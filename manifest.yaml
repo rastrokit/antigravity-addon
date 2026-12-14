@@ -1,0 +1,23 @@
+id: rastrokit-antigravity
+name: Antigravity
+version: 0.1.0
+capabilities:
+  - observer
+author: Rastro
+shortDescription: Rastreia sessões de agentes Antigravity (histórico e ao vivo) no Observar.
+description: Lê localmente os logs de sessões do Antigravity (~/.gemini/antigravity/brain), agrupa turnos em blocos reais de trabalho e exibe prompts, arquivos tocados e sessões em andamento no Observar.
+iconUrl: https://raw.githubusercontent.com/rastrokit/antigravity-addon/main/src/icon.png
+sourceUrl: https://github.com/rastrokit/antigravity-addon
+homepage: https://github.com/rastrokit/antigravity-addon#readme
+tags:
+  - antigravity
+  - ai-agents
+  - observer
+  - productivity
+tier: free
+main: dist/index.js
+requiredApiVersion: '>=0.20.0'
+releaseDate: '2026-12-14'
+changelog:
+  - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
+packages: []
