@@ -1,6 +1,6 @@
 id: rastrokit-antigravity
 name: Antigravity
-version: 0.1.2
+version: 0.1.3
 capabilities:
   - observer
 author: Rastro
@@ -16,16 +16,24 @@ tags:
   - productivity
 tier: free
 main: dist/index.js
-downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.2/rastrokit-antigravity-0.1.2.tladdon
-requiredApiVersion: '>=0.20.0'
-releaseDate: '2026-12-14'
+downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.3/rastrokit-antigravity-0.1.3.tladdon
+requiredApiVersion: '>=0.21.0'
+releaseDate: '2026-12-16'
 changelog:
   - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
 packages:
+  - version: 0.1.3
+    requiredApiVersion: '>=0.21.0'
+    releaseDate: '2026-12-16'
+    downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.3/rastrokit-antigravity-0.1.3.tladdon
+    sha256: e6ee515402c1752f962f3399655fe83b262621ce51a05754a49f1b538c55eb97
+    size: 569160
+    changelog:
+      - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
   - version: 0.1.2
+    downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.2/rastrokit-antigravity-0.1.2.tladdon
     requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-14'
-    downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.2/rastrokit-antigravity-0.1.2.tladdon
     sha256: d5a442f4d710ab62bd1bb8f001f162537efb1336045c20d942ca6d13e3ec6efc
     size: 568624
     changelog:
@@ -38,5 +46,5 @@ packages:
     size: 567510
     changelog:
       - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
-sha256: d5a442f4d710ab62bd1bb8f001f162537efb1336045c20d942ca6d13e3ec6efc
-size: 568624
+sha256: e6ee515402c1752f962f3399655fe83b262621ce51a05754a49f1b538c55eb97
+size: 569160
