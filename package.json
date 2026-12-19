@@ -2,7 +2,7 @@
   "name": "@rastrokit/antigravity-addon",
   "version": "0.1.3",
   "private": true,
-  "description": "Conector oficial Antigravity para rastrear histórico e sessões ao vivo de agentes de IA no Observar.",
+  "description": "Conector oficial Antigravity para rastrear histÃ³rico e sessÃµes ao vivo de agentes de IA no Observar.",
   "author": "Rastro <no-reply@rastrokit.dev>",
   "license": "Apache-2.0",
   "type": "module",
@@ -36,7 +36,7 @@
     "changeset": "changeset"
   },
   "dependencies": {
-    "@rastrokit/sdk": "^0.21.0",
+    "@rastrokit/sdk": "^0.22.0",
     "zod": "^3.25.0"
   },
   "devDependencies": {
