@@ -1,5 +1,11 @@
 # @rastrokit/antigravity-addon
 
+## 0.1.4
+
+### Patch Changes
+
+- 44a8d5d: Update @rastrokit/sdk dependency to ^0.22.0.
+
 ## 0.1.3
 
 ### Patch Changes

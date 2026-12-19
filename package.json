@@ -1,6 +1,6 @@
 {
   "name": "@rastrokit/antigravity-addon",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "description": "Conector oficial Antigravity para rastrear histÃ³rico e sessÃµes ao vivo de agentes de IA no Observar.",
   "author": "Rastro <no-reply@rastrokit.dev>",
