@@ -4,8 +4,8 @@ version: 0.1.4
 capabilities:
   - observer
 author: Rastro
-shortDescription: Rastreia sessões de agentes Antigravity (histórico e ao vivo) no Observar.
-description: Lê localmente os logs de sessões do Antigravity (~/.gemini/antigravity/brain), agrupa turnos em blocos reais de trabalho e exibe prompts, arquivos tocados e sessões em andamento no Observar.
+shortDescription: Rastreia sessÃµes de agentes Antigravity (histÃ³rico e ao vivo) no Observar.
+description: LÃª localmente os logs de sessÃµes do Antigravity (~/.gemini/antigravity/brain), agrupa turnos em blocos reais de trabalho e exibe prompts, arquivos tocados e sessÃµes em andamento no Observar.
 iconUrl: https://raw.githubusercontent.com/rastrokit/antigravity-addon/main/src/icon.png
 sourceUrl: https://github.com/rastrokit/antigravity-addon
 homepage: https://github.com/rastrokit/antigravity-addon#readme
@@ -17,10 +17,10 @@ tags:
 tier: free
 main: dist/index.js
 downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.4/rastrokit-antigravity-0.1.4.tladdon
-requiredApiVersion: '>=0.22.0'
+requiredApiVersion: '>=0.23.0'
 releaseDate: '2026-12-19'
 changelog:
-  - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
+  - VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity.
 packages:
   - version: 0.1.4
     requiredApiVersion: '>=0.22.0'
@@ -29,7 +29,7 @@ packages:
     sha256: ae2960a1521a3c6f03f343cf417bfc8de26845db1282f28ccbdc94dd6dcfd23f
     size: 569350
     changelog:
-      - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
+      - VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity.
   - version: 0.1.3
     downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.3/rastrokit-antigravity-0.1.3.tladdon
     requiredApiVersion: '>=0.21.0'
@@ -37,7 +37,7 @@ packages:
     sha256: e6ee515402c1752f962f3399655fe83b262621ce51a05754a49f1b538c55eb97
     size: 569160
     changelog:
-      - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
+      - VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity.
   - version: 0.1.2
     downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.2/rastrokit-antigravity-0.1.2.tladdon
     requiredApiVersion: '>=0.20.0'
@@ -45,7 +45,7 @@ packages:
     sha256: d5a442f4d710ab62bd1bb8f001f162537efb1336045c20d942ca6d13e3ec6efc
     size: 568624
     changelog:
-      - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
+      - VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity.
   - version: 0.1.1
     downloadUrl: https://github.com/rastrokit/antigravity-addon/releases/download/v0.1.1/rastrokit-antigravity-0.1.1.tladdon
     requiredApiVersion: '>=0.20.0'
@@ -53,6 +53,6 @@ packages:
     sha256: c395b9c5e2b30512ba9cd6dec859226ac2e137201a9ee16a5ac32fb3d7b37c56
     size: 567510
     changelog:
-      - Versão inicial com leitura de histórico local e detecção ao vivo de sessões Antigravity.
+      - VersÃ£o inicial com leitura de histÃ³rico local e detecÃ§Ã£o ao vivo de sessÃµes Antigravity.
 sha256: ae2960a1521a3c6f03f343cf417bfc8de26845db1282f28ccbdc94dd6dcfd23f
 size: 569350
