@@ -1,5 +1,11 @@
 # @rastrokit/antigravity-addon
 
+## 0.1.6
+
+### Patch Changes
+
+- 7d5a598: Fix corrupted accented text in the addon catalog descriptions.
+
 ## 0.1.5
 
 ### Patch Changes
